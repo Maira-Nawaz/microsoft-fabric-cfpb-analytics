@@ -11,13 +11,13 @@ The project report is named `rpt_cfpb_complaints` and is connected to the `sm_cf
 ## Screenshots
 
 ### Complaints Overview
-![Complaints Overview](../docs/images/dashboard-overview.webp)
+![Complaints Overview](../docs/images/dashboard-overview.jpg)
 
 ### Complaint Drivers
-![Complaint Drivers](../docs/images/dashboard-complaint-drivers.webp)
+![Complaint Drivers](../docs/images/dashboard-complaint-drivers.jpg)
 
 ### Response & Resolution
-![Response & Resolution](../docs/images/dashboard-response-resolution.webp)
+![Response & Resolution](../docs/images/dashboard-response-resolution.jpg)
 
 ## Report file included
 
