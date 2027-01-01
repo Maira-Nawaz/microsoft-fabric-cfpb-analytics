@@ -1,0 +1,16 @@
+# Credentials and local configuration
+kaggle.json
+.env
+.env.*
+*.pem
+*.key
+
+# Python and notebook local state
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Fabric / Spark temporary outputs
+/spark-warehouse/
+/metastore_db/
