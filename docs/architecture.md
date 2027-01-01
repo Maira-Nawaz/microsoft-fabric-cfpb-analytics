@@ -26,12 +26,12 @@ flowchart TD
 ## Fabric workspace evidence
 
 ### End-to-end pipeline
-![Fabric pipeline](images/fabric-end-to-end-pipeline.webp)
+![Fabric pipeline](images/fabric-end-to-end-pipeline.jpg)
 
 ### Gold semantic model
-![Gold semantic model](images/semantic-model-star-schema.webp)
+![Gold semantic model](images/semantic-model-star-schema.jpg)
 
 ### Deployment pipeline
-![Fabric deployment pipeline](images/deployment-pipeline.webp)
+![Fabric deployment pipeline](images/deployment-pipeline.jpg)
 
 The deployment screenshot shows Development and Test stages with a successful deployment indicator on Test. The Production stage is visible but has no workspace assigned in the captured screenshot; this repository therefore treats Production assignment as a remaining workspace configuration step rather than claiming that the screenshot proves a completed Production deployment.
