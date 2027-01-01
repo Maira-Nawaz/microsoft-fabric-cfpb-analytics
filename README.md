@@ -131,6 +131,14 @@ Dispute rate by response outcome, company response performance, company-level me
 
 See [Power BI report documentation](power-bi/README.md).
 
+### Report page previews
+
+![Complaints Overview](docs/images/dashboard-overview.jpg)
+
+![Complaint Drivers](docs/images/dashboard-complaint-drivers.jpg)
+
+![Response & Resolution](docs/images/dashboard-response-resolution.jpg)
+
 ## 8. Development and deployment
 
 The Fabric deployment screenshot shows Development, Test, and Production stages. The captured view displays a successful deployment to **Test**. The Production stage had no workspace assigned in that screenshot, so this repository does not claim that a Production deployment was completed.
