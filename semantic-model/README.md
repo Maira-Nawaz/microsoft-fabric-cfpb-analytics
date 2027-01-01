@@ -25,7 +25,7 @@ The semantic model `sm_cfpb_complaints` is built over the Gold Warehouse model. 
 
 ## Screenshot
 
-![Gold semantic model star schema](../docs/images/semantic-model-star-schema.webp)
+![Gold semantic model star schema](../docs/images/semantic-model-star-schema.jpg)
 
 ## Availability limitation
 
