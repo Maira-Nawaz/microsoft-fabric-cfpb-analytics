@@ -12,7 +12,7 @@ The supplied screenshot shows successful activity indicators on the displayed ru
 
 ## Screenshot
 
-![End-to-end Fabric pipeline](../docs/images/fabric-end-to-end-pipeline.webp)
+![End-to-end Fabric pipeline](../docs/images/fabric-end-to-end-pipeline.jpg)
 
 ## Notes
 
