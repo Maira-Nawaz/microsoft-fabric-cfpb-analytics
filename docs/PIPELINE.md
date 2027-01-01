@@ -9,3 +9,7 @@ The end-to-end pipeline `pl_cfpb_end2end` orchestrates the project workflow:
 5. Refresh the `sm_cfpb_complaints` semantic model.
 
 The provided pipeline screenshot documents the activity sequence and successful activity status shown in the captured run. Connection references, workspace IDs, and credentials are environment-specific and must be configured when recreating the pipeline.
+
+## Screenshot
+
+![End-to-end Fabric pipeline](images/fabric-end-to-end-pipeline.jpg)
